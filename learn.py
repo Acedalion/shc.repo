@@ -61,7 +61,7 @@ with st.container():
             - Large Community: Python has a large and active community, which means there are many resources available for learning and troubleshooting.
             - Cross-Platform: Python can run on multiple operating systems, including Windows, macOS, and Linux.
 
-            Python was created by Guido van Rossum in 1992. Python became popular because it is an open source language that is easy to use, 
+            Python was created by Guido van Rossum. Python became popular because it is an open source language that is easy to use, 
             easy to read and understand , anyone can use python to code.
             """
         )
@@ -136,7 +136,7 @@ with st.container():
 
 with st.container():
     st.write("---")
-    text_column,image_column = st.columns((2,1))
+    text_column,image_column = st.columns(2)
     with text_column:
         st.header("Getting Started with Python:")
         st.write("Step by step guide")
@@ -156,7 +156,7 @@ with st.container():
         st.write("[WhatsApp page >](https://wa.me+2348069750876)")
 
     with image_column:
-        st.image(shc_code6_py, width= 350)
+        st.image(shc_code6_py, width= 550)
 
 with st.container():
     st.write("---")
